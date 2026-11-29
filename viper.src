@@ -4077,18 +4077,18 @@ main_session = {
 
 user_session = {
     "theme":{
-        "title":"#e60000",   // red
+        "title":"#00A8FF",   // red
         "text":"#404040",    // dark-grey
         "arg":"#00ff00",     // green
         "bool":"#00ace6",    // light-blue
         "outline":"#404040", // dark-grey
-        "start_color":"#e60000",
+        "start_color":"#00A8FF",
         "handler_color":"#00ff00",
     },
     "static":{
         "logo":"#cccccc",    // grey
         "credits":"#ffffff", // white
-        "red":"#e60000",
+        "red":"#00A8FF",
         "green":"#00ff00",
         "dark_grey":"#404040",
         "yellow":"#e6e600",
